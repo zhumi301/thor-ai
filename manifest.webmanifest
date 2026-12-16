@@ -1,0 +1,10 @@
+{
+  "name": "Thor AI",
+  "short_name": "Thor AI",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f8ff",
+  "theme_color": "#2563eb",
+  "description": "你的私人离线 AI 助手"
+}

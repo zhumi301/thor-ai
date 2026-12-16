@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#2563eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Thor AI">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon.svg">
+  <link rel="stylesheet" href="./style.css">
+  <title>Thor AI</title>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><div class="logo">ϟ</div><div><h1>Thor AI</h1><p>你的私人本地 AI 助手</p></div></div>
+      <span class="status"><i></i> 离线优先</span>
+    </header>
+    <section class="intro" id="intro">
+      <div class="orb">✦</div>
+      <h2>你好，我是 Thor AI</h2>
+      <p>一个以隐私为先的个人 AI 助手。</p>
+      <div class="chips">
+        <button class="chip" data-prompt="用简单的中文解释什么是人工智能">解释一个概念</button>
+        <button class="chip" data-prompt="帮我写一个清晰的学习计划">制定学习计划</button>
+        <button class="chip" data-prompt="给我一个适合初学者的 Python 小项目">编程灵感</button>
+      </div>
+    </section>
+    <section id="messages" class="messages" aria-live="polite"></section>
+    <div class="notice" id="notice">当前是项目初始版：界面和聊天记录可离线使用；本地语言模型推理引擎尚未接入。</div>
+    <form id="composer" class="composer">
+      <textarea id="prompt" rows="1" placeholder="给 Thor AI 发消息…" aria-label="消息内容"></textarea>
+      <button class="send" type="submit" aria-label="发送">↑</button>
+    </form>
+    <footer>对话保存在此设备的浏览器本地存储中</footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
